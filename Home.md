@@ -5,5 +5,5 @@ qq群:
 121077492
 你需要下载群里的整合包来游玩本服务器
 discord：
-https://discord.com/invite/ndxXNvvhd3
+https://discord.gg/brnDk88wUM
 感谢你的游玩
